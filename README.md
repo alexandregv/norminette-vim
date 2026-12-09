@@ -89,4 +89,11 @@ If needed, you can specify norminette path by adding `let g:norminette_exec = '~
 All of these are compatible with Norm version 2 and 3.
 
 ## Stargazers over time
-[![Stargazers over time](https://starchart.cc/alexandregv/norminette-vim.svg?variant=adaptive)](https://starchart.cc/alexandregv/norminette-vim)
+
+<a href="https://www.star-history.com/?repos=alexandregv%2Fnorminette-vim&type=date&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=alexandregv/norminette-vim&type=date&theme=dark&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=alexandregv/norminette-vim&type=date&legend=bottom-right" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=alexandregv/norminette-vim&type=date&legend=bottom-right" />
+ </picture>
+</a>
